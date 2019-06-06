@@ -1,0 +1,13 @@
+Christ Jesus Came to Save Sinners
+1Ti 1:12  AndG2532 I thankG2192 G5485 ChristG5547 JesusG2424 ourG2257 Lord,G2962 who hath enabledG1743 me,G3165 for thatG3754 he countedG2233 meG3165 faithful,G4103 puttingG5087 me intoG1519 the ministry;G1248 
+1Ti 1:13  Who wasG5607 beforeG4386 a blasphemer,G989 andG2532 a persecutor,G1376 andG2532 injurious:G5197 butG235 I obtained mercy,G1653 becauseG3754 I didG4160 it ignorantlyG50 inG1722 unbelief.G570 
+1Ti 1:14  AndG1161 theG3588 graceG5485 of ourG2257 LordG2962 was exceeding abundantG5250 withG3326 faithG4102 andG2532 loveG26 whichG3588 is inG1722 ChristG5547 Jesus.G2424 
+1Ti 1:15  This is a faithfulG4103 saying,G3056 andG2532 worthyG514 of allG3956 acceptation,G594 thatG3754 ChristG5547 JesusG2424 cameG2064 intoG1519 theG3588 worldG2889 to saveG4982 sinners;G268 of whomG3739 IG1473 amG1510 chief.G4413 
+1Ti 1:16  HowbeitG235 for this causeG1223 G5124 I obtained mercy,G1653 thatG2443 inG1722 meG1698 firstG4413 JesusG2424 ChristG5547 might shew forthG1731 allG3956 longsuffering,G3115 forG4314 a patternG5296 to them which should hereafterG3195 believeG4100 onG1909 himG846 toG1519 lifeG2222 everlasting.G166 
+1Ti 1:17  NowG1161 unto theG3588 KingG935 eternal,G165 immortal,G862 invisible,G517 the onlyG3441 wiseG4680 God,G2316 be honourG5092 andG2532 gloryG1391 for ever and ever.G1519 G165 G165 Amen.G281 
+1Ti 1:12  And G2532 I thank G2192 G5485 Christ G5547 Jesus G2424 our G2257 Lord,G2962 who hath enabled G1743 me,G3165 for that G3754 he counted G2233 meG3165 faithful,G4103 putting G5087 me into G1519 the ministry;G1248 
+1Ti 1:13  Who was G5607 before G4386 a blasphemer,G989 and G2532 a persecutor,G1376 and G2532 injurious:G5197 but G235 I obtained mercy,G1653 because G3754 I did G4160 it ignorantly G50 in G1722 unbelief.G570 
+1Ti 1:14  And G1161 the G3588 grace G5485 of our G2257 Lord G2962 was exceeding abundant G5250 with G3326 faith G4102 and G2532 love G26 which G3588 is in G1722 Christ G5547 Jesus.G2424 
+1Ti 1:15  This is a faithful G4103 saying,G3056 and G2532 worthy G514 of all G3956 acceptation,G594 that G3754 Christ G5547 Jesus G2424 came G2064 into G1519 the G3588 world G2889 to save G4982 sinners;G268 of whom G3739 I G1473 am G1510 chief.G4413 
+1Ti 1:16  Howbeit G235 for this cause G1223 G5124 I obtained mercy,G1653 that G2443 in G1722 me G1698 first G4413 Jesus G2424 ChristG5547 might shew forthG1731 allG3956 longsuffering,G3115 forG4314 a patternG5296 to them which should hereafter G3195 believe G4100 on G1909 him G846 to G1519 life G2222 everlasting.G166 
+1Ti 1:17  Now G1161 unto the G3588 King G935 eternal,G165 immortal,G862 invisible,G517 the only G3441 wise G4680 God,G2316 be honour G5092 and G2532 glory G1391 for ever and ever.G1519 G165 G165 Amen.G281 
